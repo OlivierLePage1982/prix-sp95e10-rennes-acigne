@@ -1,0 +1,200 @@
+{
+  "stations": [
+    {
+      "id": "35000020",
+      "name": "Total Access Rennes – Av. du G. Leclerc"
+    },
+    {
+      "id": "35000021",
+      "name": "Total Access Rennes – CC Alma"
+    },
+    {
+      "id": "35000022",
+      "name": "Total Access Rennes – Rte de Fougères"
+    },
+    {
+      "id": "35200007",
+      "name": "Total Access Rennes – Rue de Nantes"
+    },
+    {
+      "id": "35000023",
+      "name": "Total Access Rennes – Rte de St-Brieuc"
+    },
+    {
+      "id": "35132004",
+      "name": "Total Access Vezin - Route de Lorient"
+    },
+    {
+      "id": "35000017",
+      "name": "Total Access Rennes – Route de Lorient"
+    },
+    {
+      "id": "35530001",
+      "name": "E.Leclerc Noyal-sur-Vilaine"
+    },
+    {
+      "id": "35520004",
+      "name": "E.Leclerc La Mézière Cap Malo"
+    },
+    {
+      "id": "35000012",
+      "name": "E.Leclerc Rennes Cleunay"
+    },
+    {
+      "id": "35770001",
+      "name": "E.Leclerc Vern-sur-Seiche"
+    },
+    {
+      "id": "35760002",
+      "name": "E.Leclerc Saint-Grégoire"
+    },
+    {
+      "id": "35410002",
+      "name": "Intermarché Domloup"
+    },
+    {
+      "id": "35340002",
+      "name": "Intermarché Liffré"
+    },
+    {
+      "id": "35340003",
+      "name": "Intermarché La Bouëxière"
+    },
+    {
+      "id": "35520003",
+      "name": "Intermarché La Mézière"
+    },
+    {
+      "id": "35700001",
+      "name": "Intermarché Rennes Longs Champs"
+    },
+    {
+      "id": "35135002",
+      "name": "Intermarché Chantepie (Gwalarn)"
+    },
+    {
+      "id": "35135001",
+      "name": "Intermarché Chantepie (Rue Loroux)"
+    },
+    {
+      "id": "35230004",
+      "name": "Intermarché Orgères"
+    },
+    {
+      "id": "35000015",
+      "name": "Esso – Rte de Lorient"
+    },
+    {
+      "id": "35230006",
+      "name": "Esso Noyal-Châtillon-sur-Seiche"
+    },
+    {
+      "id": "35830002",
+      "name": "Esso Betton"
+    },
+    {
+      "id": "35000024",
+      "name": "Avia Rennes (Rue de Châteaugiron)"
+    },
+    {
+      "id": "35770002",
+      "name": "Avia Vern-sur-Seiche"
+    },
+    {
+      "id": "35743001",
+      "name": "Station Pacé"
+    },
+    {
+      "id": "35510001",
+      "name": "Carrefour Cesson-Sévigné (Rigourdière)"
+    },
+    {
+      "id": "35510006",
+      "name": "Carrefour Contact Cesson-Sévigné (Belle Épine)"
+    },
+    {
+      "id": "35200003",
+      "name": "Carrefour Rennes Poterie"
+    },
+    {
+      "id": "35140001",
+      "name": "Carrefour Saint-Aubin-du-Cormier"
+    },
+    {
+      "id": "35131002",
+      "name": "Carrefour Chartres-de-Bretagne"
+    },
+    {
+      "id": "35136004",
+      "name": "Carrefour Saint-Jacques"
+    },
+    {
+      "id": "35330001",
+      "name": "Élan Noyal-sur-Vilaine"
+    },
+    {
+      "id": "35140002",
+      "name": "Élan Saint-Aubin-du-Cormier"
+    },
+    {
+      "id": "35410001",
+      "name": "Système U Châteaugiron"
+    },
+    {
+      "id": "35220002",
+      "name": "Système U Châteaubourg"
+    },
+    {
+      "id": "35342001",
+      "name": "Système U Liffré"
+    },
+    {
+      "id": "35250001",
+      "name": "Système U Saint-Aubin-d’Aubigné"
+    },
+    {
+      "id": "35230001",
+      "name": "Système U Noyal-Châtillon-sur-Seiche"
+    },
+    {
+      "id": "35520001",
+      "name": "Système U Melesse"
+    },
+    {
+      "id": "35200008",
+      "name": "Système U Rennes (Bd de l’Yser)"
+    },
+    {
+      "id": "35205001",
+      "name": "Système U Rennes (Rue de Nantes)"
+    },
+    {
+      "id": "35760007",
+      "name": "Système U Saint-Grégoire"
+    },
+    {
+      "id": "35770006",
+      "name": "TotalEnergies Vern-sur-Seiche"
+    },
+    {
+      "id": "35510005",
+      "name": "TotalEnergies Cesson-Sévigné"
+    },
+    {
+      "id": "35235001",
+      "name": "TotalEnergies Thorigné-Fouillard"
+    },
+    {
+      "id": "35520002",
+      "name": "TotalEnergies La Chapelle-des-Fougeretz"
+    },
+    {
+      "id": "35000025",
+      "name": "TotalEnergies Rennes (Bd Léon Bourgeois)"
+    },
+    {
+      "id": "35000019",
+      "name": "TotalEnergies Rennes (Av. Ch. Tillon)"
+    }
+  ]
+}

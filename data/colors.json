@@ -1,0 +1,26 @@
+{
+  "currency": "EUR",
+  "unit": "L",
+  "ranges": [
+    {
+      "max": 1.80,
+      "color": "#2E7D32"
+    },
+    {
+      "max": 1.85,
+      "color": "#66BB6A"
+    },
+    {
+      "max": 1.90,
+      "color": "#81C784"
+    },
+    {
+      "max": 1.95,
+      "color": "#A5D6A7"
+    },
+    {
+      "max": null,
+      "color": "#C8E6C9"
+    }
+  ]
+}
